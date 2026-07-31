@@ -85,7 +85,7 @@ h1{
 }
 
 .btn-warning{
-    color:white;
+    color:rgb(255, 12, 12);
 }
 
 .btn-danger{
@@ -115,13 +115,13 @@ h1{
     padding:12px;
     border:1px solid rgba(255,255,255,.2);
     background:rgba(255,255,255,.06);
-    color:white;
+    color:rgb(0, 0, 0);
 }
 
 .form-control:focus,
 .form-select:focus{
     background:rgba(255,255,255,.12);
-    color:white;
+    color:rgb(245, 242, 242);
     border-color:#3b82f6;
     box-shadow:0 0 12px rgba(59,130,246,.4);
 }

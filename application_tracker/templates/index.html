@@ -26,6 +26,15 @@
             <option value="Rejected">Rejected</option>
         </select>
     </form>
+    <form method="GET" class="mb-3">
+    <select name="status" class="form-select d-inline w-auto" onchange="this.form.submit()">
+        <option value="">All Statuses</option>
+        <option value="Applied" {% if request.args.get('status')=='Applied' %}selected{% endif %}>Applied</option>
+        <option value="Interview" {% if request.args.get('status')=='Interview' %}selected{% endif %}>Interviewed</option>
+        <option value="Offer" {% if request.args.get('status')=='Offer' %}selected{% endif %}>Offer Received</option>
+        <option value="Rejected" {% if request.args.get('status')=='Rejected' %}selected{% endif %}>Rejected</option>
+    </select>
+</form>
 
     <table class="table table-bordered">
         <tr>

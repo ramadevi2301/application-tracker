@@ -13,10 +13,12 @@
         <input name="role" placeholder="Role" class="form-control mb-2"
                value="{{ app['role'] if app else '' }}" required>
         <select name="status" class="form-control mb-2" required>
-            {% for s in ['Applied','Interview','Offer','Rejected'] %}
-            <option value="{{ s }}" {% if app and app['status']==s %}selected{% endif %}>{{ s }}</option>
-            {% endfor %}
-        </select>
+    <option value="">-- Select Status --</option>
+    <option value="Applied" {% if app and app['status']=='Applied' %}selected{% endif %}>Applied</option>
+    <option value="Interview" {% if app and app['status']=='Interview' %}selected{% endif %}>Interviewed</option>
+    <option value="Offer" {% if app and app['status']=='Offer' %}selected{% endif %}>Offer Received</option>
+    <option value="Rejected" {% if app and app['status']=='Rejected' %}selected{% endif %}>Rejected</option>
+</select>
         <input name="date_applied" type="date" class="form-control mb-2"
                value="{{ app['date_applied'] if app else '' }}" required>
 
